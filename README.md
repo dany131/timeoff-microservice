@@ -2,6 +2,14 @@
 
 A NestJS-based microservice that manages the complete lifecycle of employee time-off requests while maintaining balance integrity with an external Human Capital Management (HCM) system.
 
+## Repository
+
+Source code: [github.com/dany131/timeoff-microservice](https://github.com/dany131/timeoff-microservice)
+
+```bash
+git clone https://github.com/dany131/timeoff-microservice.git
+```
+
 ## Architecture Overview
 
 This service implements a **Hybrid Sync with Write-Through Validation** strategy:
