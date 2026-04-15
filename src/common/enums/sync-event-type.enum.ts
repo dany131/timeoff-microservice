@@ -1,0 +1,20 @@
+export enum SyncEventType {
+  BATCH_SYNC = 'BATCH_SYNC',
+  REALTIME_SUBMIT = 'REALTIME_SUBMIT',
+  REALTIME_QUERY = 'REALTIME_QUERY',
+  RECONCILIATION = 'RECONCILIATION',
+  WEBHOOK = 'WEBHOOK',
+}
+
+export enum SyncDirection {
+  INBOUND = 'INBOUND',
+  OUTBOUND = 'OUTBOUND',
+}
+
+export enum SyncStatus {
+  SUCCESS = 'SUCCESS',
+  FAILURE = 'FAILURE',
+  TIMEOUT = 'TIMEOUT',
+  PARTIAL = 'PARTIAL',
+  WARNING = 'WARNING',
+}
